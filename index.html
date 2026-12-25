@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Neon Echo Courier</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="wrap">
+    <h1>NEON ECHO COURIER</h1>
+    <div id="stage">
+      <canvas id="game" width="960" height="640"></canvas>
+
+      <div id="start-screen" class="overlay">
+        <h2>Night shift at the harbour</h2>
+        <p>You are ECHO-1, the last courier van on the neon harbour grid.
+           Pick up each glowing parcel and deliver it before the clock runs out.</p>
+        <p><strong>3 deliveries.</strong> Dodge the patrol drones — every hit
+           costs you speed and Mira's trust. After each drop, Mira checks in:
+           your choices change how this night ends.</p>
+        <p class="controls-line">Drive: WASD / arrow keys (or the on-screen pad).
+           Pickup &amp; dropoff: just drive onto the marker.</p>
+        <button id="start-btn">Start shift</button>
+      </div>
+
+      <div id="dialogue-screen" class="overlay hidden">
+        <h2>📻 Dispatch</h2>
+        <p id="dialogue-prompt"></p>
+        <div id="dialogue-choices"></div>
+      </div>
+
+      <div id="end-screen" class="overlay hidden">
+        <h2 id="end-title"></h2>
+        <p id="end-text"></p>
+        <p id="end-stats" class="controls-line"></p>
+        <button id="restart-btn">Drive again</button>
+      </div>
+    </div>
+
+    <div id="touch-pad" aria-label="Touch controls">
+      <button data-dir="up">▲</button>
+      <div class="pad-row">
+        <button data-dir="left">◀</button>
+        <button data-dir="down">▼</button>
+        <button data-dir="right">▶</button>
+      </div>
+    </div>
+    <p class="foot">A tiny original game built with AI assistance for the Ultimate AI Game Hackathon. No external assets.</p>
+  </main>
+  <script src="logic.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
